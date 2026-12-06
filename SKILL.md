@@ -1,6 +1,6 @@
 ---
 name: refactoring-blueprint
-description: Plan, execute, and verify behavior-preserving refactoring of code, modules, dependencies, schemas, or interfaces. Use when reducing duplication, clarifying responsibilities, improving names, extracting or moving code, replacing an implementation, paying down technical debt, or making a migration safer. Preserve observable contracts, make small reversible steps, and stop when evidence or scope is insufficient.
+description: Plan, execute, and verify behavior-preserving refactoring of code, modules, dependencies, schemas, or interfaces. Use when reducing duplication, clarifying responsibilities, improving names, extracting or moving code, replacing an implementation, paying down technical debt, or making a migration safer. Do not treat a behavior change or measured performance improvement as proven by refactoring alone; combine with the relevant feature or performance work. Preserve observable contracts and verify small steps.
 license: MIT
 ---
 
